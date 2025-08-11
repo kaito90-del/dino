@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 60">
+  <defs>
+    <linearGradient id="g2" x1="0" x2="0">
+      <stop offset="0" stop-color="#5fd38a"/>
+      <stop offset="1" stop-color="#3bbf6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="60" fill="url(#g2)" />
+  <!-- grass blades -->
+  <g fill="#2aa364" opacity="0.95">
+    <path d="M20 44 q6 -20 12 0 q-6 -6 -12 0" />
+    <path d="M60 44 q6 -18 12 0 q-6 -6 -12 0" />
+    <path d="M100 44 q6 -22 12 0 q-6 -6 -12 0" />
+    <!-- repeated via small group, but this is decorative -->
+  </g>
+</svg>
